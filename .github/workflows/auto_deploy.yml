@@ -1,6 +1,6 @@
 name: auto deploy
 
-# Publishes the nar and the network update files to GitHub Pages:
+# Publishes the nar and the network update files (the metainfo folder .ukagaka/ included) to GitHub Pages:
 #   https://yaya-shiori.github.io/shiories/   (= On_homeurl in ghost/master/dic/*/yaya_homeurl.dic)
 # Set "Settings > Pages > Build and deployment > Source" of the repository to "GitHub Actions".
 
@@ -56,6 +56,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: upload
+        # Keep v3: v4 leaves out hidden files, and the metainfo folder .ukagaka/ is one
         uses: actions/upload-pages-artifact@v3
         with:
           path: site

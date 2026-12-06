@@ -11,6 +11,9 @@
       updates2.dau            network update list  (path, MD5, size, date)
       updates.txt             the same list in the older text format
       delete.txt, ghost/..., shell/ ...  the files in the list, at the same relative paths
+      .ukagaka/               the metainfo folder. The metainfo standard recommends putting it into the nar and the
+                              update files too, so neither .narignore nor .updateignore excludes it; it is in the
+                              list at the same path as in the repository
       <balloon>/updates2.dau, updates.txt and the balloon files
                               for each balloon bundled by install.txt (balloon.directory); the balloon is not
                               in the update files of the ghost, and its descript.txt has its own "homeurl"

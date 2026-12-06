@@ -7,5 +7,5 @@ kero.name,里々
 has_terms,0
 craftman,Ukagaka Tech Team
 craftmanurl,https://ukatech.shillest.net/
-languages,ja
+languages,Japanese
 tags,all-ages,original,female,male,comedy,擬人化
